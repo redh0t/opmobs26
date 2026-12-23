@@ -1,0 +1,37 @@
+name: Opmobs
+version: 1.0-SNAPSHOT
+main: com.redhot.opmobs.Main
+api-version: '26.4'
+author: redhot
+description: Plugin de gestión y generación de mobs.
+
+depend: []
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  opmobs:
+    description: Genera un Pokemon.
+    usage: /opmobs pokemon
+    permission: opmobs.admin
+
+  boss:
+    description: Genera un Boss.
+    usage: /boss
+    permission: opmobs.admin
+
+  jack:
+    description: Genera un Jack.
+    usage: /jack
+    permission: opmobs.admin
+
+permissions:
+  opmobs.admin:
+    description: Permite generar mobs especiales.
+    default: op
+
+permissions:
+  opmobs.admin:
+    description: Permite administrar Opmobs
+    default: op
